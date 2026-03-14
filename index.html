@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown Previewer</title>
+    <meta
+      name="description"
+      content="A clean, real-time Markdown previewer built with plain HTML, CSS, and JavaScript."
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Static GitHub Pages App</p>
+          <h1>Markdown Previewer</h1>
+          <p class="subtitle">Type Markdown on the left. See rendered HTML update instantly on the right.</p>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="panel editor-panel">
+          <div class="panel-header">
+            <h2>Markdown</h2>
+            <button id="reset-button" type="button">Reset sample</button>
+          </div>
+          <label class="sr-only" for="editor">Markdown editor</label>
+          <textarea id="editor" spellcheck="false"></textarea>
+        </section>
+
+        <section class="panel preview-panel">
+          <div class="panel-header">
+            <h2>Preview</h2>
+            <span class="status-pill">Live</span>
+          </div>
+          <article id="preview" class="preview-content"></article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
